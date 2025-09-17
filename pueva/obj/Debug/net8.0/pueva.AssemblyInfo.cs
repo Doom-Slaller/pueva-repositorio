@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pueva")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8131db9169c97b6c42e32ff9b643376795dfcba7")]
 [assembly: System.Reflection.AssemblyProductAttribute("pueva")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pueva")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
