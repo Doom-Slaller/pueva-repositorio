@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dev\\C - sharp\\pueva\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{838C5B3B-DDE1-46EE-B572-DDE3EE3B048D}|pueva\\pueva.csproj|c:\\dev\\c - sharp\\pueva\\pueva\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{838C5B3B-DDE1-46EE-B572-DDE3EE3B048D}|pueva\\pueva.csproj|solutionrelative:pueva\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dev\\C - sharp\\pueva\\pueva\\Program.cs",
+              "RelativeDocumentMoniker": "pueva\\Program.cs",
+              "ToolTip": "C:\\dev\\C - sharp\\pueva\\pueva\\Program.cs",
+              "RelativeToolTip": "pueva\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:21:07.488Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

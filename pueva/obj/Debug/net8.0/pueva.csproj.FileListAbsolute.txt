@@ -1,0 +1,14 @@
+C:\dev\C - sharp\pueva\pueva\bin\Debug\net8.0\pueva.exe
+C:\dev\C - sharp\pueva\pueva\bin\Debug\net8.0\pueva.deps.json
+C:\dev\C - sharp\pueva\pueva\bin\Debug\net8.0\pueva.runtimeconfig.json
+C:\dev\C - sharp\pueva\pueva\bin\Debug\net8.0\pueva.dll
+C:\dev\C - sharp\pueva\pueva\bin\Debug\net8.0\pueva.pdb
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\pueva.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\pueva.AssemblyInfoInputs.cache
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\pueva.AssemblyInfo.cs
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\pueva.csproj.CoreCompileInputs.cache
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\pueva.dll
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\refint\pueva.dll
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\pueva.pdb
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\pueva.genruntimeconfig.cache
+C:\dev\C - sharp\pueva\pueva\obj\Debug\net8.0\ref\pueva.dll
